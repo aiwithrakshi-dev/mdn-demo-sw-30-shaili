@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Shaili · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Shaili Voice Side Panel</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #FAF7F0; color: #191715; padding: 14px; }
+    h1 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 8px; }
+    label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: #57524A; margin: 10px 0 4px; }
+    input, select, textarea { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 6px; border: 1px solid #E5DEC9; background: #FFFDF8; color: #191715; font-size: 13px; }
+    button { margin-top: 10px; height: 36px; padding: 0 14px; border-radius: 8px; border: none; background: #B8371F; color: #FFFFFF; font-weight: 600; cursor: pointer; }
+    .out { margin-top: 12px; padding: 10px; border-radius: 8px; border: 1px solid #E5DEC9; background: #FFFDF8; font-size: 14px; line-height: 1.5; white-space: pre-wrap; }
+    footer { margin-top: 16px; padding-top: 10px; border-top: 1px solid #E5DEC9; font-size: 11px; color: #57524A; }
+    footer a { color: #B8371F; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>Shaili · ಶೈಲಿ</h1>
+  <label>Shaili Server URL</label>
+  <input id="apiBase" value="http://localhost:3000" />
+  <label>Device / API Token</label>
+  <input id="token" placeholder="sh_live_hoovu_demo_key_2026" />
+  <label>Brand ID</label>
+  <input id="brandId" value="1" />
+  <label>Draft text</label>
+  <textarea id="draft" rows="5" placeholder="Paste or capture selected text..."></textarea>
+  <button id="rewriteBtn">Rewrite in voice</button>
+  <div id="result" class="out" style="display:none"></div>
+  <footer>
+    Design &amp; developed by <a href="https://www.mydesignnexus.in/" target="_blank" rel="noopener">mydesignnexus</a> · WhatsApp: +91 8861 241984
+  </footer>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

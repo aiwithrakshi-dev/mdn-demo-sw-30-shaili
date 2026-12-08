@@ -1,0 +1,24 @@
+{
+  "routes": [
+    "/",
+    "/try",
+    "/docs",
+    "/extension",
+    "/link",
+    "/guides",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/privacy",
+    "/terms",
+    "/app",
+    "/app/review",
+    "/app/integrations",
+    "/app/usage",
+    "/app/activity",
+    "/app/settings",
+    "/app/design-system",
+    "/app/about",
+    "/admin"
+  ]
+}

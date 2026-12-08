@@ -1,0 +1,70 @@
+{
+  "durationSec": 121,
+  "transcript": "Welcome to Shaili. Every team uses AI to draft faster, yet every draft ends up sounding like the same generic brochure. Shaili learns how your brand actually writes, so every draft sounds like you.\n\nStart by bringing fifty real writing samples: Instagram captions, newsletters, WhatsApp broadcasts, or support replies. Shaili automatically holds out twenty percent of your samples to test its own accuracy before you ever publish a line.\n\nFrom your writing, Shaili builds a human-readable voice profile. Every single style trait is backed by verbatim quotes from your real samples, paired with your preferred words, banned clich\u00e9s, and channel targets. Nothing goes live until a human approves it.\n\nNow paste any AI draft onto the editorial desk. Shaili rewrites it side by side with up to three variants, showing every edit with a classic red-pencil diff. Keep or revert each change sentence by sentence in a single click.\n\nBest of all, your facts are sacred. Shaili automatically verifies every price, date, number, link, handle, and proper name. If a rewrite alters a single fact or invents a claim, Shaili blocks acceptance until you review it.\n\nEvery draft receives a deterministic voice score from zero to one hundred across six dimensions: rhythm, vocabulary, tone, texture, language, and closeness. Same text, same score, with every lost point clearly explained.\n\nAnd Shaili speaks your audience's language natively: Indian English, Kannada, Hindi, Kanglish, and Hinglish, from playful coffee-shop captions to crisp solar engineering updates.\n\nTake your brand voice wherever you write with our REST API, stateless MCP server for AI agents, Google Docs add-on, and Chrome side panel. Shaili: your voice, not the AI's. Designed and developed by MyDesignNexus. Questions or custom onboarding? Reach us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four.",
+  "chapters": [
+    {
+      "number": "01",
+      "title": "Your voice, not the AI\u2019s",
+      "description": "Learn your real brand voice so every AI draft sounds authentically like your team.",
+      "startSec": 0,
+      "durationSec": 14,
+      "text": "Welcome to Shaili. Every team uses AI to draft faster, yet every draft ends up sounding like the same generic brochure. Shaili learns how your brand actually writes, so every draft sounds like you."
+    },
+    {
+      "number": "02",
+      "title": "Teach from 50 real samples",
+      "description": "Upload captions, emails, or CSV exports; Shaili holds out 20% automatically to test accuracy.",
+      "startSec": 14,
+      "durationSec": 15,
+      "text": "Start by bringing fifty real writing samples: Instagram captions, newsletters, WhatsApp broadcasts, or support replies. Shaili automatically holds out twenty percent of your samples to test its own accuracy before you ever publish a line."
+    },
+    {
+      "number": "03",
+      "title": "Voice profile backed by quotes",
+      "description": "Every style trait cites verbatim quotes from your real writing with preferred and banned lexicon.",
+      "startSec": 29,
+      "durationSec": 16,
+      "text": "From your writing, Shaili builds a human-readable voice profile. Every single style trait is backed by verbatim quotes from your real samples, paired with your preferred words, banned clich\u00e9s, and channel targets. Nothing goes live until a human approves it."
+    },
+    {
+      "number": "04",
+      "title": "Side-by-side red-pencil rewrite",
+      "description": "Up to three rewrite variants with classic red-pencil diffs and sentence-by-sentence toggles.",
+      "startSec": 45,
+      "durationSec": 15,
+      "text": "Now paste any AI draft onto the editorial desk. Shaili rewrites it side by side with up to three variants, showing every edit with a classic red-pencil diff. Keep or revert each change sentence by sentence in a single click."
+    },
+    {
+      "number": "05",
+      "title": "Facts are sacred",
+      "description": "Prices, dates, numbers, URLs, handles, and names are verified unchanged on every variant.",
+      "startSec": 60,
+      "durationSec": 14,
+      "text": "Best of all, your facts are sacred. Shaili automatically verifies every price, date, number, link, handle, and proper name. If a rewrite alters a single fact or invents a claim, Shaili blocks acceptance until you review it."
+    },
+    {
+      "number": "06",
+      "title": "Deterministic 0\u2013100 voice score",
+      "description": "Same text always yields the same score across Rhythm, Vocabulary, Tone, Texture, Language, and Closeness.",
+      "startSec": 74,
+      "durationSec": 14,
+      "text": "Every draft receives a deterministic voice score from zero to one hundred across six dimensions: rhythm, vocabulary, tone, texture, language, and closeness. Same text, same score, with every lost point clearly explained."
+    },
+    {
+      "number": "07",
+      "title": "Every channel & language",
+      "description": "Native segmentation across Indian English, Kannada, Hindi, Kanglish, and Hinglish.",
+      "startSec": 89,
+      "durationSec": 13,
+      "text": "And Shaili speaks your audience's language natively: Indian English, Kannada, Hindi, Kanglish, and Hinglish, from playful coffee-shop captions to crisp solar engineering updates."
+    },
+    {
+      "number": "08",
+      "title": "API, MCP & Chrome Extension",
+      "description": "Connect your CMS via /api/v1, AI agents via /mcp, Chrome side panel, or Google Docs add-on.",
+      "startSec": 101,
+      "durationSec": 20,
+      "text": "Take your brand voice wherever you write with our REST API, stateless MCP server for AI agents, Google Docs add-on, and Chrome side panel. Shaili: your voice, not the AI's. Designed and developed by MyDesignNexus. Questions or custom onboarding? Reach us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four."
+    }
+  ]
+}

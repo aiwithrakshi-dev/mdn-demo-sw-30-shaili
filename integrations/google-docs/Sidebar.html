@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Shaili · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ -->
+<html>
+<body style="font-family:sans-serif;background:#FAF7F0;color:#191715;padding:12px;">
+  <h2 style="font-family:Georgia,serif;margin-top:0;">Shaili · Brand Voice</h2>
+  <p style="font-size:12px;color:#57524A;">Rewrite your Google Doc selection in your approved brand voice while keeping all facts intact.</p>
+  <input id="apiBase" value="https://your-shaili-host" style="width:100%;margin-bottom:8px;padding:6px;" />
+  <input id="apiKey" placeholder="sh_live_..." style="width:100%;margin-bottom:8px;padding:6px;" />
+  <input id="brandId" value="1" style="width:100%;margin-bottom:8px;padding:6px;" />
+  <button onclick="run()" style="background:#B8371F;color:#fff;border:none;padding:8px 14px;border-radius:6px;cursor:pointer;">Rewrite selection</button>
+  <pre id="out" style="white-space:pre-wrap;font-size:12px;margin-top:12px;"></pre>
+  <footer style="margin-top:16px;font-size:11px;color:#57524A;">
+    Design &amp; developed by <a href="https://www.mydesignnexus.in/" target="_blank">mydesignnexus</a> · WhatsApp: +91 8861 241984
+  </footer>
+  <script>
+    function run() {
+      google.script.run.withSuccessHandler(function(r){
+        document.getElementById('out').textContent = r.variants[0].text + '\nScore: ' + r.variants[0].score.total + '/100';
+      }).rewriteSelection(
+        document.getElementById('apiBase').value,
+        document.getElementById('apiKey').value,
+        document.getElementById('brandId').value,
+        'Email'
+      );
+    }
+  </script>
+</body>
+</html>

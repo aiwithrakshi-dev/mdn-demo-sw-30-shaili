@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Shaili — Brand Voice Editor",
+  "version": "1.0.0",
+  "description": "Rewrite and score drafts in your brand's real voice. Design & developed by mydesignnexus (https://www.mydesignnexus.in/).",
+  "author": "mydesignnexus (https://www.mydesignnexus.in/)",
+  "permissions": ["sidePanel", "storage", "activeTab", "scripting"],
+  "host_permissions": ["http://localhost:3000/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Shaili Voice Side Panel"
+  }
+}

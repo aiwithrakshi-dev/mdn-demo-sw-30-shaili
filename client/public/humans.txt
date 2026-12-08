@@ -1,0 +1,9 @@
+/* TEAM */
+Studio: mydesignnexus
+Site: https://www.mydesignnexus.in/
+WhatsApp Contact: +91 8861 241984
+
+/* SITE */
+Product: Shaili (ಶೈಲಿ / शैली) — Brand Voice Engine
+Standards: HTML5, CSS3, TypeScript, React, Express, Drizzle ORM, MCP
+Credit: Design & developed by mydesignnexus — https://www.mydesignnexus.in/
